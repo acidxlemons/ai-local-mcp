@@ -1,0 +1,20 @@
+# Ignorar modelos y blobs pesados
+ollama/models/
+openwebui/
+qdrant_data/
+postgres_data/
+redis_data/
+__pycache__/
+.env
+*.rdb
+*.db
+*.bin
+*.pt
+*.ckpt
+*.tar
+*.zip
+*.gz
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

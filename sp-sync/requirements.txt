@@ -1,0 +1,8 @@
+msal==1.28.0
+requests==2.32.3
+qdrant-client==1.9.1
+SQLAlchemy==2.0.32
+psycopg2-binary==2.9.9
+tqdm==4.66.5
+sentence-transformers==3.0.1
+nltk==3.9.1

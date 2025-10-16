@@ -1,0 +1,24 @@
+model_list:
+  # --- Gemma 3 12B IT (texto + visión) ---
+  - model_name: "gemma3-12b-it-local"     # <- este nombre verás en Open WebUI
+    litellm_params:
+      model: "ollama/gemma3:12b"          # Gemma 3 12B (multimodal)
+      api_base: "http://ollama-gpu:11434"
+      api_key: "NA"
+
+  # (opcional) Texto alternativo
+  - model_name: "qwen2.5-7b-local"
+    litellm_params:
+      model: "ollama/qwen2.5:7b-instruct"
+      api_base: "http://ollama-gpu:11434"
+      api_key: "NA"
+
+  # (opcional) Otra visión
+  - model_name: "qwen2.5-vl-7b-local"
+    litellm_params:
+      model: "ollama/qwen2.5-vl:7b"
+      api_base: "http://ollama-gpu:11434"
+      api_key: "NA"
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
